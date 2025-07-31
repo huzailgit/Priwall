@@ -1,10 +1,8 @@
 pluginManagement {
-    val flutterSdkPath = run {
+    val flutterSdkPath = extra["flutter.sdk"]?.toString() ?: System.getenv("FLUTTER_SDK") ?: run {
         val properties = java.util.Properties()
         file("local.properties").inputStream().use { properties.load(it) }
-        val flutterSdkPath = properties.getProperty("flutter.sdk")
-        require(flutterSdkPath != null) { "flutter.sdk not set in local.properties" }
-        flutterSdkPath
+        properties.getProperty("flutter.sdk") ?: throw GradleException("flutter.sdk not set in local.properties")
     }
 
     includeBuild("$flutterSdkPath/packages/flutter_tools/gradle")
@@ -16,10 +14,13 @@ pluginManagement {
     }
 }
 
-plugins {
-    id("dev.flutter.flutter-plugin-loader") version "1.0.0"
-    id("com.android.application") version "8.7.0" apply false
-    id("org.jetbrains.kotlin.android") version "1.8.22" apply false
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
+    repositories {
+        google()
+        mavenCentral()
+    }
 }
 
+rootProject.name = "pri_wall_clean"  // Match your project name
 include(":app")
