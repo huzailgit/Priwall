@@ -1,13 +1,11 @@
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
-    id("dev.flutter.flutter-gradle-plugin")
 }
 
 android {
     namespace = "com.example.pri_wall_clean"
     compileSdk = 34
-    ndkVersion = "27.0.12077973"
 
     compileOptions {
         coreLibraryDesugaringEnabled = true
@@ -38,8 +36,4 @@ android {
 dependencies {
     coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.0.4")
     implementation("androidx.multidex:multidex:2.0.1")
-}
-
-flutter {
-    source = "../.."
 }
