@@ -9,24 +9,24 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  flutter_blue_plus: ^1.10.0
+    flutter_blue_plus: ^1.35.5
   geolocator: ^14.0.2
-  hive: ^2.2.3
-  flutter_local_notifications: ^19.3.0
+  hive: ^4.0.1
+  flutter_local_notifications: ^19.4.0
   lottie: ^3.3.1
-  provider: ^6.0.5
-  shared_preferences: ^2.2.0
+  provider: ^6.1.2
+  shared_preferences: ^2.5.3
   permission_handler: ^12.0.1
   intl: ^0.20.2
-  flutter_svg: ^2.0.5
+  flutter_svg: ^2.2.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_native_splash: ^2.3.1
-  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.4.6
+  flutter_launcher_icons: ^0.14.4
   hive_generator: ^2.0.1
-  build_runner: ^2.3.3
+  build_runner: ^2.6.0
 
 flutter:
   uses-material-design: true
