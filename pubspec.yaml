@@ -26,7 +26,7 @@ dev_dependencies:
   flutter_native_splash: any
   flutter_launcher_icons: any
   hive_generator: any
-  build_runner: any
+  build_runner: ^2.5.4
 
 flutter:
   uses-material-design: true
