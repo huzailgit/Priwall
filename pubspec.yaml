@@ -9,23 +9,23 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  flutter_blue_plus: any
-  geolocator: any
-  hive: any
-  flutter_local_notifications: any
-  lottie: any
-  provider: any
-  shared_preferences: any
-  permission_handler: any
-  intl: any
-  flutter_svg: any
+  flutter_blue_plus: ^1.0.0  # Replace with the latest stable version
+  geolocator: ^9.0.0  # Replace with the latest stable version
+  hive: ^2.0.0  # Replace with the latest stable version
+  flutter_local_notifications: ^9.0.0  # Replace with the latest stable version
+  lottie: ^1.0.0  # Replace with the latest stable version
+  provider: ^6.0.0  # Replace with the latest stable version
+  shared_preferences: ^2.0.0  # Replace with the latest stable version
+  permission_handler: ^10.0.0  # Replace with the latest stable version
+  intl: ^0.17.0  # Replace with the latest stable version
+  flutter_svg: ^1.0.0  # Replace with the latest stable version
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_native_splash: any
-  flutter_launcher_icons: any
-  hive_generator: any
+  flutter_native_splash: ^2.0.0  # Replace with the latest stable version
+  flutter_launcher_icons: ^0.10.0  # Replace with the latest stable version
+  hive_generator: ^1.0.0  # Replace with the latest stable version
   build_runner: ^2.5.4
 
 flutter:
